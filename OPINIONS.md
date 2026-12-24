@@ -136,6 +136,12 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Thariq Shihipar (Anthropic) argued that building is easier but generating value is still hard. (2026) [G37]
 - Bala Ramdoss (Amazon Lens) argued that the thing to focus on is the layer between the model and something a human can interact with. (2026) [G41]
 
+### Recent conference talks (Dec 14–18, 2026; attributed to guests, not our views)
+- Alex Lebedev (PostHog) described moving from surfaced reports to agent-shipped PRs on their self-driving team, noting users increasingly want their own agent to consume a product's reports rather than using another UI directly. (2026) [G45]
+- Patrick Debois (Tessl) framed "multiplayer software factories" as extending the classic CI/CD factory so sales, marketing, and engineering all query and reuse the same shared pipeline pieces. (2026) [G46]
+- Francisco Javier Arceo (Baseten) argued for "keeping the harness and owning your inference" rather than bundling yourself entirely inside a frontier lab's hosted stack. (2026) [G47]
+- Stephen Chin & Cassandra Chin presented on improving PR quality and cutting token cost on pull requests at AI Engineer Code Summit. (2026) [G48]
+
 ## Where our community disagrees (both sides kept)
 
 - Is the agent harness dying, or the thing that makes agents reliable?: Speakers at our events disagree on the agent harness. Jediah Katz (SpaceXAI, 2026) argued the harness makes itself obsolete through a data flywheel. Tejas Kumar (IBM) described the harness as everything around the model that grounds it in reality, and Ryan Lopopolo (OpenAI) argued that the structure you build around infinite code capacity is what makes it productive. [C1]
