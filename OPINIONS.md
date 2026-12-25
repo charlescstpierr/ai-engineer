@@ -57,6 +57,7 @@ Two kinds of material, kept apart. First, what we (AI Engineer, the conference a
 - Tiny teams matter more as agents spread: every company can have one, big or small. (2026) [O39]
 - Anyone can succeed as an AI engineer without ever training a model, and there will be many more of them than ML engineers. (2023) [O40]
 - A new discipline goes foom every 100 years; physics had the 1900s and AI will define the 2000s. (2023) [O41]
+- We moved to @AIE on X and are doubling down on turning high-signal in-person events for top AI engineers, founders, leaders, and researchers into free learning opportunities for millions online. (2026) [O42]
 
 ## What the community says (guests at our events; their views, not ours)
 
@@ -141,6 +142,10 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Patrick Debois (Tessl) framed "multiplayer software factories" as extending the classic CI/CD factory so sales, marketing, and engineering all query and reuse the same shared pipeline pieces. (2026) [G46]
 - Francisco Javier Arceo (Baseten) argued for "keeping the harness and owning your inference" rather than bundling yourself entirely inside a frontier lab's hosted stack. (2026) [G47]
 - Stephen Chin & Cassandra Chin presented on improving PR quality and cutting token cost on pull requests at AI Engineer Code Summit. (2026) [G48]
+- Lauren Tan (@poteto, SpaceXAI) recommended putting agents on bug duty after every release, spending tokens on verification (TLA+, Lean, UI tests), and banning `useEffect` in product code by pushing it into framework APIs. (2026, Code Summit) [G49]
+- Dex Horthy (@dexhorthy, Factory) argued for picking your arguments with the agent and planning around what hurts to change later (e.g. database schema over button color). (2026, Code Summit) [G50]
+- Melvin Johnson (@melvinjohnsonp, Google DeepMind) warned about agents claiming work they never did, arguing we should check final answers against the full run and reward honest partial progress. (2026) [G51]
+- Kent C. Dodds (@kentcdodds) recommended encoding PR checklists as scripts rather than long prompts and storing architectural decision records (ADRs) in Markdown with why choices were made and what would revisit them. (2026, Code Summit) [G52]
 
 ## Where our community disagrees (both sides kept)
 

@@ -63,4 +63,4 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 37. "I hope that you figure out your generative process for generating loops and propagate it down to your teams, to your personal workflows, to your lives." (2026) [V38]
 38. "Engineers, founders, sponsors, partners, colleagues, and friends, welcome to the AI Engineer Summit 2023." (2023) [V39]
 39. "we're really trying to make a home in New York" (2026) [V40]
-
+40. "Hi everyone, I’m now @AIE!* I am 3 years old and I'm happy to double down on X." (2026) [V41]

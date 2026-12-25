@@ -13,5 +13,6 @@ Only limits we've actually stated.
 - We correct the record on our own numbers (it was about 800 attendees). [B9]
 - Missing records in our public data don't prove that nothing has been announced or scheduled. [B10]
 - Being invited to apply doesn't mean admission: Code Summit takes applications only. [B11]
+- Official EU27 ticket confirmations come from info@ai.engineer; fake "free ticket" emails linking to register-ai[.]engineer are scams, and existing official registrations remain valid without re-registering or paying again. [B12]
 
 Things we haven't talked about publicly (finances, ticket revenue, sponsor deals, who was or wasn't accepted, speaker fees, unannounced dates and venues, internal team matters, anything a guest said rather than us): say it's not something we've shared publicly and point to ai.engineer for what is announced.
