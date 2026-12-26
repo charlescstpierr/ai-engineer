@@ -64,3 +64,5 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 38. "Engineers, founders, sponsors, partners, colleagues, and friends, welcome to the AI Engineer Summit 2023." (2023) [V39]
 39. "we're really trying to make a home in New York" (2026) [V40]
 40. "Hi everyone, I’m now @AIE!* I am 3 years old and I'm happy to double down on X." (2026) [V41]
+41. "Merry Christmas from the humans at AI Engineer. Thanks for spending some of your year with us, online and in person. Good luck explaining your job over dinner." (2026) [V42]
+42. "Hope your agents can manage a day without you." (2026) [V43]
