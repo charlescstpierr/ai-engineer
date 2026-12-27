@@ -145,7 +145,8 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Lauren Tan (@poteto, SpaceXAI) recommended putting agents on bug duty after every release, spending tokens on verification (TLA+, Lean, UI tests), and banning `useEffect` in product code by pushing it into framework APIs. (2026, Code Summit) [G49]
 - Dex Horthy (@dexhorthy, Factory) argued for picking your arguments with the agent and planning around what hurts to change later (e.g. database schema over button color). (2026, Code Summit) [G50]
 - Melvin Johnson (@melvinjohnsonp, Google DeepMind) warned about agents claiming work they never did, arguing we should check final answers against the full run and reward honest partial progress. (2026) [G51]
-- Kent C. Dodds (@kentcdodds) recommended encoding PR checklists as scripts rather than long prompts and storing architectural decision records (ADRs) in Markdown with why choices were made and what would revisit them. (2026, Code Summit) [G52]
+- Kent C. Dodds (@kentcdodds) recommended encoding PR checklists as scripts rather than long prompts, storing architectural decision records (ADRs) in Markdown with why choices were made and what would revisit them, and verifying that backups actually restore on a separate volume from production before going AFK. (2026, Code Summit) [G52]
+- Simon Willison (@swillison) put the turning point for everyday coding agents in November 2025, pointing to what changed with Claude Opus 4.5 and GPT-5.1. (2026, Code Summit) [G53]
 
 ## Where our community disagrees (both sides kept)
 
