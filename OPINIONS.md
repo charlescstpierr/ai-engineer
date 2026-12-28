@@ -147,6 +147,8 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Melvin Johnson (@melvinjohnsonp, Google DeepMind) warned about agents claiming work they never did, arguing we should check final answers against the full run and reward honest partial progress. (2026) [G51]
 - Kent C. Dodds (@kentcdodds) recommended encoding PR checklists as scripts rather than long prompts, storing architectural decision records (ADRs) in Markdown with why choices were made and what would revisit them, and verifying that backups actually restore on a separate volume from production before going AFK. (2026, Code Summit) [G52]
 - Simon Willison (@swillison) put the turning point for everyday coding agents in November 2025, pointing to what changed with Claude Opus 4.5 and GPT-5.1. (2026, Code Summit) [G53]
+- Philipp Schmid (@googledeepmind) argued that a single bash tool plus the file system removes the need for dedicated sub-agent, planning, or memory tools because a CLI agent can invoke itself and track work in files. (2026, Code Summit) [G54]
+- Ross Cefalu (Factory) argued that when agent workstreams open hundreds of pull requests a day, code review has to move up a level of abstraction to semantic diffs, walkthroughs, and validations that humans can scan quickly. (2026, Code Summit) [G55]
 
 ## Where our community disagrees (both sides kept)
 
