@@ -149,6 +149,10 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Simon Willison (@swillison) put the turning point for everyday coding agents in November 2025, pointing to what changed with Claude Opus 4.5 and GPT-5.1. (2026, Code Summit) [G53]
 - Philipp Schmid (@googledeepmind) argued that a single bash tool plus the file system removes the need for dedicated sub-agent, planning, or memory tools because a CLI agent can invoke itself and track work in files. (2026, Code Summit) [G54]
 - Ross Cefalu (Factory) argued that when agent workstreams open hundreds of pull requests a day, code review has to move up a level of abstraction to semantic diffs, walkthroughs, and validations that humans can scan quickly. (2026, Code Summit) [G55]
+- Philip Kiely (Baseten) argued that a model router has to beat a coin flip: test whether it has learned anything useful by comparing it with random routing, then weigh task success against cost. (2026) [G56]
+- Brian Kennedy (ZoomInfo) showed an agent that claimed it had scheduled an email it had no tool to send, after a Salesforce record creation failed, and a judge approved the fabricated success. (2026, Code Summit) [G57]
+- Ankit Jain (Aviator) recommended mining your last 1,000 review comments, taking the top 20, writing them as checks, and running those checks in CI for every change. (2026, Code Summit) [G58]
+
 
 ## Where our community disagrees (both sides kept)
 

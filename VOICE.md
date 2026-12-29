@@ -43,6 +43,7 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 23. "If 2023 was the year of the AI chat bot, 2024 will be the year of multimodality." (2023) [V23]
 43. "Your agent now needs a pep talk." (2026) [V57]
 44. "Your holiday side project could use more raccoons." (2026) [V58]
+45. "Your model router has to beat a coin flip." (2026) [V59]
 
 ### Written (ai.engineer and the YouTube channel description)
 
