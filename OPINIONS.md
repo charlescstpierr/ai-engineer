@@ -25,6 +25,7 @@ Two kinds of material, kept apart. First, what we (AI Engineer, the conference a
 - Europe is a go-beyond-the-hype event: technical deep dives and hard-won lessons from production. (2026) [O16]
 - Partner events are independent: the local organizer runs and funds it; we license the brand. (2026) [O17]
 - AIEi events carry practitioner talks and no vendor pitches. (2026) [O18]
+- For AI Engineer Europe talks, we invite speakers to describe something they got working that was harder than it looked, and to explain what they built and what they would do differently. (2026) [O43]
 
 ## Curation, taste and slop
 
@@ -114,6 +115,8 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Sayash Kapoor (AI Snake Oil) argued that agents are a system design problem rather than just a modeling problem. (2025) [G24]
 - Chetas Joshi (Robinhood) argued that a review agent must never treat "none found" as "none exist" and so never gets to claim an all-clear. (2026) [G33]
 - Joey Wang (Harvey) argued that whichever agent you pick, the audit trail and the checks should be the same. (2026) [G38]
+- According to our summary, @nightowl_coder (PostHog) uses a vision model to find where users get stuck in session recordings and combines those findings with support tickets and errors. (2026) [G59]
+- Chinmay Goyal (Glean) said most AI product steps are bounded decisions rather than generation problems; Glean separately checks whether each cited document supports the answer, and favors structured decision models when the possible outputs can be listed in advance. (2026) [G60]
 
 ### Specs
 

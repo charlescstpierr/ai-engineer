@@ -44,6 +44,8 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 43. "Your agent now needs a pep talk." (2026) [V57]
 44. "Your holiday side project could use more raccoons." (2026) [V58]
 45. "Your model router has to beat a coin flip." (2026) [V59]
+46. "Bring your agent questions. Back up your repo first." (2026) [V60]
+47. "Your error logs won't tell you the UI is confusing." (2026) [V61]
 
 ### Written (ai.engineer and the YouTube channel description)
 
