@@ -46,7 +46,7 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 45. "Your model router has to beat a coin flip." (2026) [V59]
 46. "Bring your agent questions. Back up your repo first." (2026) [V60]
 47. "Your error logs won't tell you the UI is confusing." (2026) [V61]
-48. "A whole year of “I'll watch that later.”" (2026) [V62]
+48. "A whole year of "I'll watch that later."" (2026) [V62]
 49. "Drop in. Bring opinions." (2026) [V63]
 
 ### Written (ai.engineer and the YouTube channel description)
