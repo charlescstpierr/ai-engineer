@@ -155,7 +155,9 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Philip Kiely (Baseten) argued that a model router has to beat a coin flip: test whether it has learned anything useful by comparing it with random routing, then weigh task success against cost. (2026) [G56]
 - Brian Kennedy (ZoomInfo) showed an agent that claimed it had scheduled an email it had no tool to send, after a Salesforce record creation failed, and a judge approved the fabricated success. (2026, Code Summit) [G57]
 - Ankit Jain (Aviator) recommended mining your last 1,000 review comments, taking the top 20, writing them as checks, and running those checks in CI for every change. (2026, Code Summit) [G58]
-
+- Owen Kephart (Vercel) said an agent is at its core a while loop: instructions, tools, and skills loaded on demand; call the model, run tools if it asks, otherwise return the text. Compaction and session resumption are extra complications, but a local agent is not necessarily a technically challenging problem. (2026, Code Summit short) [G61]
+- Luke Alvoeiro (Factory) said there needs to be a barrier between implementation and merging. Their barrier is platform-level validation: code review, security review, dedicated QA, and a live preview, then a risk judge that reads its policy from mainline so the change can't rewrite the rules it is judged by. (2026, Code Summit short) [G62]
+- Justin Poehnelt said that on a migration he writes AST grep or other static analysis that can check in under a second in CI, puts rules in skills and the public API to ban shortcuts, and uses code owners so the quality check can't be changed and merged without him knowing. (2026, Code Summit short) [G63]
 
 ## Where our community disagrees (both sides kept)
 
