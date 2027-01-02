@@ -158,6 +158,11 @@ Never present these as AI Engineer's position. Say who argued it and that they s
 - Owen Kephart (Vercel) said an agent is at its core a while loop: instructions, tools, and skills loaded on demand; call the model, run tools if it asks, otherwise return the text. Compaction and session resumption are extra complications, but a local agent is not necessarily a technically challenging problem. (2026, Code Summit short) [G61]
 - Luke Alvoeiro (Factory) said there needs to be a barrier between implementation and merging. Their barrier is platform-level validation: code review, security review, dedicated QA, and a live preview, then a risk judge that reads its policy from mainline so the change can't rewrite the rules it is judged by. (2026, Code Summit short) [G62]
 - Justin Poehnelt said that on a migration he writes AST grep or other static analysis that can check in under a second in CI, puts rules in skills and the public API to ban shortcuts, and uses code owners so the quality check can't be changed and merged without him knowing. (2026, Code Summit short) [G63]
+- Jeffrey Pinner (Exa) said agents don't search like people: people type about three words into Google, while agents search with more or less full sentences, and those extra words add constraints, versioning, dates, and places that keyword ranking wasn't really designed to handle. (2026, Code Summit short) [G64]
+- Scott Tolinski (Syntax) said that with five agents running at once, each asking a pile of questions, people hit decision fatigue: they feel more productive but have never felt so tired. (2026, Code Summit short) [G65]
+- Frank Coyle (Berkeley) described hooks as the guardrail opportunity: session start and end, user prompt submit, and permission requests, so you can intervene without inserting stuff into the code itself. (2027, Code Summit short) [G66]
+- Natalie Serrino (Gimlet Labs) asked what becomes possible as inference gets much faster, and said it is important in AI to skate to where the puck is moving. (2027, Code Summit short) [G67]
+
 
 ## Where our community disagrees (both sides kept)
 

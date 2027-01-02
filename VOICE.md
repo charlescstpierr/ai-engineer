@@ -48,6 +48,12 @@ Verbatim from our official posts, site copy and organizer speech (swyx, Ben Dunp
 47. "Your error logs won't tell you the UI is confusing." (2026) [V61]
 48. "A whole year of "I'll watch that later."" (2026) [V62]
 49. "Drop in. Bring opinions." (2026) [V63]
+50. "Someone show us something better, please." (2027) [V64]
+51. "You can generate technical debt very quickly." (2026) [V65]
+52. "The model you prototype with doesn't have to be the one you scale with." (2026) [V66]
+53. "The death of the IDE sounded dramatic to @swyx." (2026) [V67]
+54. "Still sitting on a talk idea? Send it." (2026) [V68]
+55. "AGI or not, there's still software to build." (2027) [V69]
 
 ### Written (ai.engineer and the YouTube channel description)
 
